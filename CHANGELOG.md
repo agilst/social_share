@@ -1,3 +1,8 @@
+## Unreleased
+
+- Updates the minimum supported SDK version to Flutter 3.44/Dart 3.12
+- Migrates the Android plugin to built-in Kotlin
+
 ## 2.5.0
 
 - Support iOS 27 / Xcode 27 and the UIScene life cycle
